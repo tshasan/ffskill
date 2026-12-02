@@ -1,6 +1,6 @@
 ---
-name: ffskill-stop-slop
-description: Edit Firefox bug reports, review comments, commit text, UI copy, and other engineering prose for clarity. Use when asked to remove filler or formulaic writing, or to clean up code comments while preserving their technical meaning.
+name: ffskill-slopremover
+description: Edit Firefox bug reports, review comments, commit text, UI copy, and other engineering prose for clarity. Use when asked to remove filler or formulaic writing while preserving technical meaning.
 license: MPL-2.0
 ---
 
@@ -43,11 +43,8 @@ of certainty. Keep wording the author explicitly wants to retain.
 
 ## When asked to edit code comments
 
-Limit edits to the requested comments. Remove decorative banners, workflow
-narration, and descriptions that merely repeat a signature. Keep tool
-directives, license notices, meaningful JSDoc types, and the constraints a
-maintainer needs, such as why an observer must run before teardown or which
-bug requires a workaround. Check that the diff leaves executable code intact.
+For comments in a patch, use `ffskill-tight-comments`. For a comment pasted
+into chat, apply its keep, tighten, and delete verdicts to that comment.
 
 ## Deliver
 

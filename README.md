@@ -11,7 +11,10 @@ Skills for working on Firefox with Codex, Claude Code, and pi.
 | [ffskill-clean-commits](skills/ffskill-clean-commits/SKILL.md) | Reword local draft commits in the author's Firefox format while preserving their trees, reviewers, and Phabricator revision links. |
 | [ffskill-style-review](skills/ffskill-style-review/SKILL.md) | Review JavaScript and TypeScript for simplicity, type precision, lifecycle bugs, test quality, and performance. Add `--fix` to apply mechanical fixes to a local patch. |
 | [ffskill-write-cheatproof-test](skills/ffskill-write-cheatproof-test/SKILL.md) | Write or review a browser mochitest that runs the real code and mocks only the external boundary, then prove the test can fail by breaking the code under test. `ffskill-style-review` uses its checklist on test files. |
-| [ffskill-stop-slop](skills/ffskill-stop-slop/SKILL.md) | Edit bug reports, review comments, and engineering prose while preserving technical meaning and tone. |
+| [ffskill-write-docs](skills/ffskill-write-docs/SKILL.md) | Write or cut down a doc. Start from one key sentence, then keep only paragraphs that are true, important, new to the reader, and stated with the right strength. |
+| [ffskill-tight-comments](skills/ffskill-tight-comments/SKILL.md) | Keep, tighten, delete, or move each comment a patch adds, so the survivors explain only what the code cannot. Changes comment text only. |
+| [ffskill-tutor](skills/ffskill-tutor/SKILL.md) | Teach through questions tied to the spec and the Firefox tree. Concept mode explains ideas like origins one layer at a time. Code area mode scores each topic from finding the code up to reviewing patches in it. |
+| [ffskill-slopremover](skills/ffskill-slopremover/SKILL.md) | Edit bug reports, review comments, and engineering prose while preserving technical meaning and tone. |
 
 ## Install
 
@@ -54,7 +57,11 @@ Start a new agent session in your Firefox checkout. Invoke a skill with `$ffskil
 | Reword the current draft stack | `$ffskill-clean-commits local` | `/ffskill-clean-commits local` | `/skill:ffskill-clean-commits local` |
 | Review a stack or a Phabricator revision | `$ffskill-style-review local` | `/ffskill-style-review D123456` | `/skill:ffskill-style-review D123456` |
 | Add coverage for a Firefox UI change | `$ffskill-write-cheatproof-test test this sidebar change` | `/ffskill-write-cheatproof-test test this sidebar change` | `/skill:ffskill-write-cheatproof-test test this sidebar change` |
-| Edit a review comment | `$ffskill-stop-slop edit this review comment` | `/ffskill-stop-slop edit this review comment` | `/skill:ffskill-stop-slop edit this review comment` |
+| Write a source doc for a component | `$ffskill-write-docs document the sidebar store` | `/ffskill-write-docs document the sidebar store` | `/skill:ffskill-write-docs document the sidebar store` |
+| Tighten the comments in a stack | `$ffskill-tight-comments local` | `/ffskill-tight-comments local` | `/skill:ffskill-tight-comments local` |
+| Learn a component well enough to patch it | `$ffskill-tutor teach me the session store so I can fix bugs in it` | `/ffskill-tutor teach me the session store so I can fix bugs in it` | `/skill:ffskill-tutor teach me the session store so I can fix bugs in it` |
+| Learn a web platform concept | `$ffskill-tutor what is an origin` | `/ffskill-tutor what is an origin` | `/skill:ffskill-tutor what is an origin` |
+| Edit a review comment | `$ffskill-slopremover edit this review comment` | `/ffskill-slopremover edit this review comment` | `/skill:ffskill-slopremover edit this review comment` |
 
 Style review runs in the current session or delegates up to three independent passes when the agent supports subagents. In pi, it runs the passes in the current session. It leaves the checkout untouched by default. Commit cleanup rewrites selected local draft messages when asked to apply them.
 
