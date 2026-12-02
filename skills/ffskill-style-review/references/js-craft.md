@@ -100,7 +100,7 @@ flagging it.
 
 ## Tests
 
-Flag only these here. A deep test review belongs to `/ffskill-write-cheatproof-test`.
+Flag only these here. A deep test review belongs to the `ffskill-write-cheatproof-test` skill.
 
 - Include-style assertions where the test could assert the whole output with
   `Assert.deepEqual`. The reader then sees the output without running the code.

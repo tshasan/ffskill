@@ -1,6 +1,6 @@
 # ffskill
 
-Skills for working on Firefox with Codex and Claude Code.
+Skills for working on Firefox with Codex, Claude Code, and pi.
 
 ## Skills
 
@@ -23,6 +23,7 @@ only in that checkout.
 | --- | --- | --- |
 | Codex | `~/.agents/skills/` | `.agents/skills/` |
 | Claude Code | `~/.claude/skills/` | `.claude/skills/` |
+| pi | `~/.pi/agent/skills/` or `~/.agents/skills/` | `.pi/skills/` or `.agents/skills/` |
 
 For example, link style review for Codex by running these commands from the
 root of this repository.
@@ -32,22 +33,30 @@ mkdir -p ~/.agents/skills
 ln -s "$PWD/skills/ffskill-style-review" ~/.agents/skills/
 ```
 
+pi can also install the whole repository as a package, which keeps the
+skills as siblings and updates with `pi update`. Add `-l` to install it for the
+current project only.
+
+```sh
+pi install git:github.com/tshasan/ffskill
+```
+
 Install related skills as siblings in the same directory so their cross-links
 resolve. Symlinks pick up edits in this repository. If you move the repository,
 recreate its links.
 
-Start a new agent session in your Firefox checkout. Invoke a skill with `$ffskill-…` in Codex or `/ffskill-…` in Claude Code.
+Start a new agent session in your Firefox checkout. Invoke a skill with `$ffskill-…` in Codex, `/ffskill-…` in Claude Code, or `/skill:ffskill-…` in pi. Every agent also loads a skill on its own when a request matches its description.
 
-| Task | Codex | Claude Code |
-| --- | --- | --- |
-| Find a shared HTTP server fixture for several tabs | `$ffskill-find-precedent serve several test tabs from one HTTP server` | `/ffskill-find-precedent serve several test tabs from one HTTP server` |
-| Clean up a working diff and suggest split points | `$ffskill-reviewable-diff working tree` | `/ffskill-reviewable-diff working tree` |
-| Reword the current draft stack | `$ffskill-clean-commits local` | `/ffskill-clean-commits local` |
-| Review a stack or a Phabricator revision | `$ffskill-style-review local` | `/ffskill-style-review D123456` |
-| Add coverage for a Firefox UI change | `$ffskill-write-cheatproof-test test this sidebar change` | `/ffskill-write-cheatproof-test test this sidebar change` |
-| Edit a review comment | `$ffskill-stop-slop edit this review comment` | `/ffskill-stop-slop edit this review comment` |
+| Task | Codex | Claude Code | pi |
+| --- | --- | --- | --- |
+| Find a shared HTTP server fixture for several tabs | `$ffskill-find-precedent serve several test tabs from one HTTP server` | `/ffskill-find-precedent serve several test tabs from one HTTP server` | `/skill:ffskill-find-precedent serve several test tabs from one HTTP server` |
+| Clean up a working diff and suggest split points | `$ffskill-reviewable-diff working tree` | `/ffskill-reviewable-diff working tree` | `/skill:ffskill-reviewable-diff working tree` |
+| Reword the current draft stack | `$ffskill-clean-commits local` | `/ffskill-clean-commits local` | `/skill:ffskill-clean-commits local` |
+| Review a stack or a Phabricator revision | `$ffskill-style-review local` | `/ffskill-style-review D123456` | `/skill:ffskill-style-review D123456` |
+| Add coverage for a Firefox UI change | `$ffskill-write-cheatproof-test test this sidebar change` | `/ffskill-write-cheatproof-test test this sidebar change` | `/skill:ffskill-write-cheatproof-test test this sidebar change` |
+| Edit a review comment | `$ffskill-stop-slop edit this review comment` | `/ffskill-stop-slop edit this review comment` | `/skill:ffskill-stop-slop edit this review comment` |
 
-Style review runs in the current session or delegates up to three independent passes when supported. It leaves the checkout untouched by default. Commit cleanup rewrites selected local draft messages when asked to apply them.
+Style review runs in the current session or delegates up to three independent passes when the agent supports subagents. In pi, it runs the passes in the current session. It leaves the checkout untouched by default. Commit cleanup rewrites selected local draft messages when asked to apply them.
 
 ## Requirements
 

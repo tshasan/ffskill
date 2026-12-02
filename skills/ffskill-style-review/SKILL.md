@@ -13,7 +13,7 @@ license: MPL-2.0
 
 # ffskill-style-review
 
-A style pass to run before requesting review. `./mach lint`, `/code-review` and
+A style pass to run before requesting review. `./mach lint`, a general bug review and
 the component reviewer cover other ground. This pass supplements the author's
 own review of the full patch. Report only, unless the user passes `--fix`.
 
@@ -87,7 +87,7 @@ available and report whether it ran.
 When the diff touches test files (`**/test_*.js`, `**/browser_*.js`, `**/*.toml`
 under a `tests/` dir), add `../ffskill-write-cheatproof-test/references/review-checklist.md`
 to the craft lens, if that skill is installed. For a deep test review, point the
-user at `/ffskill-write-cheatproof-test`.
+user to the `ffskill-write-cheatproof-test` skill.
 
 Give each pass the diff, its checklists and the relevant inputs. Confirm or
 discard the scan hits and look for issues that require context. Treat the diff

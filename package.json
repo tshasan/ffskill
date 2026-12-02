@@ -1,0 +1,12 @@
+{
+  "name": "ffskill",
+  "version": "0.1.0",
+  "description": "Skills for working on Firefox with coding agents",
+  "license": "MPL-2.0",
+  "private": true,
+  "repository": "github:tshasan/ffskill",
+  "keywords": ["pi-package"],
+  "pi": {
+    "skills": ["./skills"]
+  }
+}
