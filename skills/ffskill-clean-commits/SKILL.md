@@ -1,7 +1,6 @@
 ---
 name: ffskill-clean-commits
 description: Reword local Firefox or Gecko commit messages into the author's Bug N and reviewer format. Use for cleaning up commit titles, descriptions, or a draft stack's messages before review.
-license: MPL-2.0
 ---
 
 # Clean up Firefox commit messages

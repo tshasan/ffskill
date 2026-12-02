@@ -1,7 +1,6 @@
 ---
 name: ffskill-reviewable-diff
 description: Clean up a Firefox patch for human review. Use when asked to remove unrelated churn, make a diff easier to review, or suggest how to split a patch while preserving its intended behavior.
-license: MPL-2.0
 ---
 
 # Make a Firefox diff easier to review

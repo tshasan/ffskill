@@ -1,7 +1,6 @@
 ---
 name: ffskill-slopremover
 description: Edit Firefox bug reports, review comments, commit text, UI copy, and other engineering prose for clarity. Use when asked to remove filler or formulaic writing while preserving technical meaning.
-license: MPL-2.0
 ---
 
 # Edit engineering prose

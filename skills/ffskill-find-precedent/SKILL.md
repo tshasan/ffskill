@@ -1,7 +1,6 @@
 ---
 name: ffskill-find-precedent
 description: Find an existing Firefox or Gecko helper, implementation, or test to reuse. Use when someone asks how Firefox already handles a behavior, whether a helper exists, or which in-tree example to follow before writing a patch.
-license: MPL-2.0
 ---
 
 # Find a Firefox precedent

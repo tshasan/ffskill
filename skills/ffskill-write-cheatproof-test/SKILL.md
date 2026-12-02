@@ -1,7 +1,6 @@
 ---
 name: ffskill-write-cheatproof-test
 description: Write a cheat-proof end-to-end test in the Firefox tree — one that runs the real code in a realistic environment (real browser, real server, real UI) and mocks only the expensive external boundary. Use when asked to write, add, or fix a test for Firefox front-end or Smart Window / AI Window / PageExtractor code; when a generated test needs review for whether it actually proves anything; or when reproducing a bug as a test (STR/ER/AR). Trigger on "write a test for X", "add test coverage", "reproduce this bug as a test", "is this test cheat-proof", "does this test prove anything".
-license: MPL-2.0
 ---
 
 # Cheat-proof tests

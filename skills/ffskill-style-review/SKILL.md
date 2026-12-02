@@ -8,7 +8,6 @@ description: >
   AI-codegen artifacts, one-line commit messages. Use when the user asks to
   style-review, self-review or pre-review a patch, the working tree, the local
   stack, or a D-number before requesting review.
-license: MPL-2.0
 ---
 
 # ffskill-style-review

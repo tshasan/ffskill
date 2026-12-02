@@ -1,7 +1,6 @@
 ---
 name: ffskill-tight-comments
 description: Tighten the code comments a Firefox patch adds or changes, keeping only the ones that tell a maintainer something the code cannot. Use on a working tree, commit, local stack, or D-number when comments or JSDoc are verbose, narrate the code, or restate it.
-license: MPL-2.0
 ---
 
 # Tighten comments in a Firefox patch
@@ -44,7 +43,7 @@ Read the code each comment sits on, then give the comment one verdict:
   goes in the commit message. A design overview goes in the component's docs.
   An open question goes in the bug or the review.
 
-Keep these as they are: license headers, lint and tool directives
+Preserve legal notices, tool directives
 (`eslint-disable`, `@ts-expect-error`, `prettier-ignore`), JSDoc types the
 type checker reads, and `TODO` with a bug number.
 

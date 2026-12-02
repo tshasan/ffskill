@@ -1,7 +1,6 @@
 ---
 name: ffskill-write-docs
 description: Write or rewrite Firefox documentation that stays brief and earns every paragraph. Use for in-tree source docs, READMEs, design or architecture docs, briefs, proposals, and postmortems, or to cut a bloated doc down to what readers need.
-license: MPL-2.0
 ---
 
 # Write useful Firefox docs

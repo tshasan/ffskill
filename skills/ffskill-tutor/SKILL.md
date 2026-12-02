@@ -1,7 +1,6 @@
 ---
 name: ffskill-tutor
 description: Teach through questions grounded in the spec and the Firefox tree. Use when someone asks what a web platform or Firefox concept is or how it works, such as origins, browsing context parents and children, or principals. Also use when they want to learn a Firefox component well enough to patch it, or to be taught, quizzed, or onboarded on either.
-license: MPL-2.0
 ---
 
 # Firefox tutor
